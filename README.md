@@ -140,6 +140,17 @@ The demonstration video shows predictions for all four categories and empty-inpu
 
 [Demonstration video](reports/demo.mp4)
 
+The model was uploaded using the Hugging Face CLI:
+
+```bash
+hf auth login
+hf upload SaraAly/lakeshore-ticket-sorter ./model .
+```
+
+The model card was created directly on Hugging Face.
+The local model can be recreated by running
+`python final_evaluation.py`.
+
 ## Tests
 
 Run the automated tests and code quality checks:
