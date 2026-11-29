@@ -14,11 +14,7 @@ def test_tfidf_beats_majority():
     majority_predictions = majority.predict(validation[["text"]])
     tfidf_predictions = tfidf.predict(validation["text"])
 
-    majority_accuracy = accuracy_score(
-        validation["label"], majority_predictions
-    )
-    tfidf_accuracy = accuracy_score(
-        validation["label"], tfidf_predictions
-    )
+    majority_accuracy = accuracy_score(validation["label"], majority_predictions)
+    tfidf_accuracy = accuracy_score(validation["label"], tfidf_predictions)
 
     assert tfidf_accuracy > majority_accuracy

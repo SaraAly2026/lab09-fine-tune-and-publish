@@ -29,3 +29,20 @@ def test_training_sample(size):
     assert len(sample) == size
     assert set(sample["label"]) == set(LABELS)
     assert set(sample["ticket_id"]).issubset(set(train["ticket_id"]))
+
+
+def test_split_reproducibility():
+    first_split = split_data(seed=42)
+    second_split = split_data(seed=42)
+
+    for first, second in zip(first_split, second_split, strict=True):
+        assert first["ticket_id"].tolist() == second["ticket_id"].tolist()
+
+
+def test_sample_reproducibility():
+    train, _, _ = split_data()
+
+    first = sample_training(train, 100, seed=42)
+    second = sample_training(train, 100, seed=42)
+
+    assert first["ticket_id"].tolist() == second["ticket_id"].tolist()
