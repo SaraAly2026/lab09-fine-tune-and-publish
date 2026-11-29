@@ -1,0 +1,41 @@
+text,label,prediction,correct
+"I only used the bike for 30 minutes and returned it, but I'm still being charged.",billing,bike_fault,False
+"It said $30 per hour, but I was charged $60.",billing,billing,True
+"I paid for the bike rental and cancelled my booking, but I haven't received my money back.",billing,billing,True
+"I tried to pay and it said the payment failed, but when I checked my bank the money was already taken.",billing,billing,True
+"I had a discount code and I used it when I booked the bike, but I still paid the regular price.",billing,billing,True
+"My friend and I rented two bikes for the same time, but I paid more than her.",billing,station,False
+I booked a bike for two hours but only used it for one hour. Can I get some of my money back?,billing,billing,True
+I paid yesterday but I didn't get a reciept.,billing,billing,True
+"I already paid when I booked the bike, so why do I have to pay again?",billing,billing,True
+I wanted to pay with my other card but the money was taken from my old card.,billing,billing,True
+I was riding the bike and suddenly I started hearing a strange sound from the front.,bike_fault,bike_fault,True
+"I tried to make the seat higher because it was too low for me, but I couldn't move it.",bike_fault,bike_fault,True
+I couldn't put my foot properly on the pedal because it was bent.,bike_fault,bike_fault,True
+I rented an electric bike but after ten minutes I had to ride it like a regular bike.,bike_fault,bike_fault,True
+Every time I tried to turn right the bike was shaking.,bike_fault,bike_fault,True
+I was going down a hill and it was really hard to stop the bike.,bike_fault,bike_fault,True
+The seat was wet inside because the cover was damaged.,bike_fault,bike_fault,True
+I felt that something was touching the front wheel while I was riding.,bike_fault,bike_fault,True
+The bike was fine at the beginning but after a few minutes the back tire started losing air.,bike_fault,bike_fault,True
+I couldn't move the handelbar properly.,bike_fault,bike_fault,True
+I followed the location on the map but when I got there I couldn't find any rental station.,station,account,False
+I went to pick up a bike before work but there was nothing available.,station,bike_fault,False
+I wanted to return the bike near my house but there was no free space.,station,station,True
+I tried to use the machine but the screen was completely black.,station,account,False
+I usually pick up my bike from this location but today the whole area was closed.,station,station,True
+"I checked the app before leaving my house and it showed five bikes, but when I arrived there were none.",station,account,False
+I put my card inside the machine and couldn't get it back.,station,billing,False
+I couldn't reach the bike parking area because there was construction in front of it.,station,station,True
+I tried three different parking spots but none of them accepted the bike.,station,station,True
+The machne at the rental location is not working.,station,station,True
+I changed my phone and downloaded the app again but I couldn't get into my old account.,account,account,True
+I want to use my account on my new phone without losing my membership.,account,account,True
+When I created my account I entered the wrong date of birth and now I can't change it.,account,account,True
+I was able to use my account yesterday but today it says my account is suspended.,account,account,True
+I moved to a new house and I want to change my address in the app.,account,station,False
+I'm trying to register but it keeps telling me that I already have an account.,account,account,True
+I don't have access to my old phone number anymore. How can I update it?,account,account,True
+I'm sure my passwrod is correct but I still can't open my account.,account,billing,False
+I logged into my account but I couldn't find any of the trips I made last month.,account,account,True
+I stopped using the service six months ago and now I want to activate my old membership again.,account,station,False

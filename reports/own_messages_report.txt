@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     billing       0.80      0.80      0.80        10
+  bike_fault       0.83      1.00      0.91        10
+     station       0.62      0.50      0.56        10
+     account       0.70      0.70      0.70        10
+
+    accuracy                           0.75        40
+   macro avg       0.74      0.75      0.74        40
+weighted avg       0.74      0.75      0.74        40

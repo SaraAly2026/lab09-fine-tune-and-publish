@@ -1,0 +1,25 @@
+{
+  "selected_model": "full",
+  "sample_size": 300,
+  "seed": 42,
+  "epochs": 10,
+  "learning_rate": 0.00005,
+  "test": {
+    "majority": {
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.11290322580645161
+    },
+    "tfidf": {
+      "accuracy": 0.8291666666666667,
+      "macro_f1": 0.8285500133774703
+    },
+    "full": {
+      "accuracy": 0.9041666666666667,
+      "macro_f1": 0.9033425640018944
+    }
+  },
+  "own_messages": {
+    "accuracy": 0.75,
+    "macro_f1": 0.7411616161616161
+  }
+}

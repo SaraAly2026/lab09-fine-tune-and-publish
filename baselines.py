@@ -45,12 +45,8 @@ if __name__ == "__main__":
         majority_predictions = majority.predict(validation[["text"]])
         tfidf_predictions = tfidf.predict(validation["text"])
 
-        majority_accuracy = accuracy_score(
-            validation["label"], majority_predictions
-        )
-        tfidf_accuracy = accuracy_score(
-            validation["label"], tfidf_predictions
-        )
+        majority_accuracy = accuracy_score(validation["label"], majority_predictions)
+        tfidf_accuracy = accuracy_score(validation["label"], tfidf_predictions)
 
         print(f"\nTraining size: {size}")
         print(f"Majority accuracy: {majority_accuracy:.4f}")

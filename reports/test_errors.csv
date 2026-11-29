@@ -1,0 +1,24 @@
+ticket_id,text,label,prediction,correct
+70149,"Hi, I need help with my last ride. Pelase advise.",bike_fault,account,False
+70710,Please look into this as soon as possible. Thanks.,billing,bike_fault,False
+70949,I need help with my last ride.,bike_fault,account,False
+70105,"Good morning, This happened again today. Thank you.",billing,station,False
+70787,Nothing wroks the way it should. Thanks.,account,bike_fault,False
+70658,"Hi, I am not happy with the service.",account,station,False
+70980,"Hello team, Please look into this as soon as possible. Thanks.",account,bike_fault,False
+71042,Something is wrong and I do not know who to ask. Thank you.,station,bike_fault,False
+70619,"To whom it may concern, Nothing works the way it should. This is the second time.",billing,bike_fault,False
+70416,"Hello team, I need help with my last ride. Please advise.",station,account,False
+70756,"To whom it may concern, Something is wrong and I do not know who to ask. Please advise.",station,bike_fault,False
+71172,"Good morning, Nothing works the way it should. Thank you.",account,billing,False
+70983,I am not happy with the service. This is the sceond time.,billing,station,False
+70556,I need help with my last ride.,station,account,False
+70396,"To whom it may concern, I need help with my last ride. This is the second time.",bike_fault,account,False
+70328,Something is wrong and I do not know who to ask. Thanks.,account,bike_fault,False
+71078,"Good morning, This happened again today. Please advise.",billing,station,False
+70083,Plaese look into this as soon as possible. Thanks.,billing,bike_fault,False
+70839,Please look into this as soon as possible. Thanks.,station,bike_fault,False
+70204,"To whom it may concern, This happened again today.",station,bike_fault,False
+70764,"Hello team, Please look into this as soon as possible.",account,bike_fault,False
+70409,"Hello team, I need help with my last ride.",station,account,False
+70257,"Hi, This happened again today. Please advise.",account,bike_fault,False

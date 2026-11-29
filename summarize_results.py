@@ -7,9 +7,7 @@ REPORT_DIR = Path("reports")
 
 
 def summarize_results():
-    results = pd.read_csv(
-        REPORT_DIR / "experiment_results.csv"
-    )
+    results = pd.read_csv(REPORT_DIR / "experiment_results.csv")
 
     summary = (
         results.groupby(["model", "sample_size"])
@@ -24,13 +22,9 @@ def summarize_results():
         .reset_index()
     )
 
-    summary["accuracy_range"] = (
-        summary["accuracy_max"] - summary["accuracy_min"]
-    )
+    summary["accuracy_range"] = summary["accuracy_max"] - summary["accuracy_min"]
 
-    summary["macro_f1_range"] = (
-        summary["macro_f1_max"] - summary["macro_f1_min"]
-    )
+    summary["macro_f1_range"] = summary["macro_f1_max"] - summary["macro_f1_min"]
 
     summary.to_csv(
         REPORT_DIR / "summary_results.csv",

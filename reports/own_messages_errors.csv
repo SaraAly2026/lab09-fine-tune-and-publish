@@ -1,0 +1,11 @@
+text,label,prediction,correct
+"I only used the bike for 30 minutes and returned it, but I'm still being charged.",billing,bike_fault,False
+"My friend and I rented two bikes for the same time, but I paid more than her.",billing,station,False
+I followed the location on the map but when I got there I couldn't find any rental station.,station,account,False
+I went to pick up a bike before work but there was nothing available.,station,bike_fault,False
+I tried to use the machine but the screen was completely black.,station,account,False
+"I checked the app before leaving my house and it showed five bikes, but when I arrived there were none.",station,account,False
+I put my card inside the machine and couldn't get it back.,station,billing,False
+I moved to a new house and I want to change my address in the app.,account,station,False
+I'm sure my passwrod is correct but I still can't open my account.,account,billing,False
+I stopped using the service six months ago and now I want to activate my old membership again.,account,station,False

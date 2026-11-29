@@ -41,27 +41,27 @@ def run_experiments():
             majority = train_majority(sample)
             predictions = majority.predict(validation[["text"]])
 
-            results.append({
-                "model": "majority",
-                "sample_size": size,
-                "seed": seed,
-                **evaluate_predictions(
-                    validation["label"], predictions
-                ),
-            })
+            results.append(
+                {
+                    "model": "majority",
+                    "sample_size": size,
+                    "seed": seed,
+                    **evaluate_predictions(validation["label"], predictions),
+                }
+            )
 
             # TF-IDF baseline
             tfidf = train_tfidf(sample, seed)
             predictions = tfidf.predict(validation["text"])
 
-            results.append({
-                "model": "tfidf",
-                "sample_size": size,
-                "seed": seed,
-                **evaluate_predictions(
-                    validation["label"], predictions
-                ),
-            })
+            results.append(
+                {
+                    "model": "tfidf",
+                    "sample_size": size,
+                    "seed": seed,
+                    **evaluate_predictions(validation["label"], predictions),
+                }
+            )
 
             # DistilBERT variants
             for variant, learning_rate in SETTINGS.items():
@@ -80,22 +80,24 @@ def run_experiments():
                     validation["text"].tolist(),
                 )
 
-                results.append({
-                    "model": variant,
-                    "sample_size": size,
-                    "seed": seed,
-                    **evaluate_predictions(
-                        validation["label"], predictions
-                    ),
-                })
-
-                for record in history:
-                    epoch_logs.append({
+                results.append(
+                    {
                         "model": variant,
                         "sample_size": size,
                         "seed": seed,
-                        **record,
-                    })
+                        **evaluate_predictions(validation["label"], predictions),
+                    }
+                )
+
+                for record in history:
+                    epoch_logs.append(
+                        {
+                            "model": variant,
+                            "sample_size": size,
+                            "seed": seed,
+                            **record,
+                        }
+                    )
 
                 del model, tokenizer
 

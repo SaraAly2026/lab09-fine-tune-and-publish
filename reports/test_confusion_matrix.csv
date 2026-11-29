@@ -1,0 +1,5 @@
+,billing,bike_fault,station,account
+billing,49,3,3,0
+bike_fault,0,67,0,3
+station,0,4,59,3
+account,1,5,1,42
